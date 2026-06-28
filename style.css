@@ -1,0 +1,116 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Times New Roman;
+}
+
+body{
+    background:white;
+}
+
+.container{
+
+    width:90%;
+    margin:auto;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:30px;
+}
+
+.left{
+    width:45%;
+}
+
+.left img{
+
+    width:100%;
+
+}
+
+.right{
+
+    width:50%;
+
+}
+
+h1{
+
+    text-align:center;
+    margin-bottom:20px;
+
+}
+
+hr{
+
+    border:1px solid red;
+    margin-bottom:30px;
+
+}
+
+.row{
+
+    display:flex;
+    margin-bottom:18px;
+    align-items:flex-start;
+
+}
+
+.row label{
+
+    width:170px;
+    font-size:20px;
+
+}
+
+.row input[type=text],
+.row input[type=date],
+.row input[type=time]{
+
+    width:180px;
+    padding:5px;
+
+}
+
+.double{
+
+    display:flex;
+    gap:20px;
+
+}
+
+textarea{
+
+    width:320px;
+    height:80px;
+    resize:none;
+
+}
+
+.gender{
+
+    display:flex;
+    gap:20px;
+
+}
+
+.check{
+
+    display:flex;
+    flex-direction:column;
+    gap:5px;
+
+}
+
+button{
+
+    margin-left:170px;
+
+    padding:8px 20px;
+
+    cursor:pointer;
+
+}
